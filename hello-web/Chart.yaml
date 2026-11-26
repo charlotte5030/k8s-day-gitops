@@ -1,0 +1,6 @@
+apiVersion: v2
+name: hello-web
+description: The hello-web sample app from the morning lab, packaged as a Helm chart
+type: application
+version: 0.1.0
+appVersion: "0.4"
